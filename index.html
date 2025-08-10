@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maren Bot</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@600&display=swap');
+
+        body {
+            margin: 0;
+            font-family: 'Orbitron', sans-serif;
+            background: radial-gradient(circle at center, #100012, #000);
+            color: white;
+            overflow-x: hidden;
+        }
+
+        header {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        h1 {
+            font-size: 3em;
+            color: #ff80d5;
+            text-shadow: 0 0 6px #ff80d5, 0 0 12px #cc66aa;
+            animation: glow 2s infinite alternate;
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 6px #ff80d5, 0 0 12px #cc66aa; }
+            to { text-shadow: 0 0 12px #ff80d5, 0 0 20px #cc66aa; }
+        }
+
+        p {
+            font-size: 1.1em;
+            color: #ffb3ec;
+            max-width: 600px;
+        }
+
+        .buttons a {
+            display: inline-block;
+            margin: 15px;
+            padding: 12px 25px;
+            border: 2px solid #ff80d5;
+            border-radius: 50px;
+            color: #ff80d5;
+            font-weight: bold;
+            text-decoration: none;
+            text-shadow: 0 0 3px #ff80d5;
+            transition: 0.3s;
+        }
+
+        .buttons a:hover {
+            background: #ff80d5;
+            color: white;
+            box-shadow: 0 0 12px #ff80d5, 0 0 24px #cc66aa;
+        }
+
+        section {
+            padding: 60px 20px;
+        }
+
+        h2 {
+            color: #ff80d5;
+            text-shadow: 0 0 8px #ff80d5;
+        }
+
+        /* Yanda ortalı (iki sütun) düzen */
+        .two-column {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+            max-width: 1000px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .two-column > div {
+            flex: 1;
+            min-width: 280px;
+            background: rgba(255, 128, 213, 0.04);
+            padding: 20px;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 128, 213, 0.15);
+            box-shadow: 0 0 8px rgba(255, 128, 213, 0.2);
+        }
+
+        footer {
+            background: #0a000d;
+            padding: 20px;
+            font-size: 0.8em;
+            color: #ffb3ec;
+            text-align: center;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>✨ Maren Bot ✨</h1>
+        <p>Akıllı, güçlü ve çok yönlü Discord botu. Ticket sistemi, yapay zekâ sohbeti ve daha fazlası!</p>
+        <div class="buttons">
+            <a href="https://discord.com/oauth2/authorize?client_id=1176627485165756546&permissions=8&integration_type=0&scope=bot+applications.commands" target="_blank">📥 Sunucuna Ekle</a>
+            <a href="https://discord.gg/rVxAYxArXX" target="_blank">💬 Destek Sunucusu</a>
+            <a href="#features">⚡ Özellikler</a>
+        </div>
+    </header>
+
+    <section id="features">
+        <div class="two-column">
+            <div>
+                <h2>⚡ Özellikler</h2>
+                <p>• Gelişmiş Ticket Sistemi<br>• Sunucuya Özel Blacklist<br>• Yapay Zekâ Sohbet Botu<br>• Sunucu Yönetim Komutları<br>• Hızlı ve Güvenilir Performans</p>
+            </div>
+            <div>
+                <h2>💎 Neden Maren?</h2>
+                <p>Maren, modern Discord sunucularının ihtiyaç duyduğu tüm özellikleri tek bir pakette sunar.  
+                Hem moderasyon hem eğlence hem de kullanıcı deneyimi için tasarlandı.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Maren Bot | Tüm Hakları Saklıdır.</p>
+        <p>📧 İletişim: <a href="mailto:MarenBotOfficall@gmail.com" style="color:#ff80d5;">MarenBotOfficall@gmail.com</a></p>
+    </footer>
+
+</body>
+</html>
